@@ -2,6 +2,9 @@
 
 Site qui permet de parcourir les jeux de la carte SD de l'Anbernic RG556 : PC, iPhone et console (manette).
 
+En ligne : https://slt-debug.github.io/rg556-catalogue/ (GitHub Pages, publié à chaque envoi sur `main`).
+Après une mise à jour : `git add -A`, `git commit`, `git push`, et le site se republie en 1 à 2 minutes.
+
 ## Mettre à jour le catalogue
 
 1. Copier la carte SD (ou la mettre à jour) dans `D:\Informatique\Anbernic 556\SD RETROGAME`.
