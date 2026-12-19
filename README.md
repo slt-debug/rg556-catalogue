@@ -18,6 +18,20 @@ Après une mise à jour : `git add -A`, `git commit`, `git push`, et le site se 
 3. Si des jeux n'ont pas de genre de référence, ils sont listés dans `sans-genre.csv` : ajouter leur genre dans
    `genres-manuels.csv`, puis relancer `build.py`.
 
+## Jaquettes manquantes (en ligne)
+
+Les jeux sans image sur la carte reçoivent une jaquette de la base libretro-thumbnails :
+
+```powershell
+python jaquettes.py proposer
+python jaquettes.py telecharger --tout
+python build.py "D:\Informatique\Anbernic 556\SD RETROGAME"
+```
+
+`proposer` écrit `jaquettes-web.csv` (jeu, jaquette proposée, type de correspondance : exact, titre ou proche).
+Mettre `non` dans la colonne `ok` refuse une jaquette ; supprimer alors `sources/jaquettes-web/<id>.png` et relancer
+`build.py`. Les originaux (environ 430 Mo) restent sur le PC, seul le site réduit est publié.
+
 ## Voir le site sur le PC
 
 ```powershell

@@ -258,6 +258,9 @@ def main(source):
                  'f': chemin.name + ('/' if est_dossier else '')}
             if not sur:
                 e['v'] = 1  # genre à vérifier
+            web = SOURCES / 'jaquettes-web' / f'{jid}.png'   # jaquette trouvée en ligne (jaquettes.py)
+            if not cover and web.exists():
+                cover = web
             if cover:
                 vignette(cover, SITE / 'covers' / f'{jid}.jpg', 240); e['c'] = 1
             if shot:

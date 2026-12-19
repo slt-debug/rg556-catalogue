@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 jeux-brut.csv
+site/_validation.html
+sources/jaquettes-web/
