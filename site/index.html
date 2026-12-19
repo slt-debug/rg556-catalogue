@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catalogue RG556</title>
+<meta name="theme-color" content="#0d0d0d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Catalogue">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side" aria-label="Filtres">
+    <h1>Catalogue RG556</h1>
+    <p class="sub" id="total"></p>
+    <h2>Console</h2>
+    <nav id="f-sys" class="list"></nav>
+    <h2>Genre</h2>
+    <nav id="f-gen" class="list"></nav>
+  </aside>
+  <main>
+    <header class="top">
+      <h1 class="only-narrow">Catalogue</h1>
+      <label class="search"><span class="sr">Rechercher un jeu</span>
+        <input id="q" type="search" placeholder="Rechercher un jeu" autocomplete="off" enterkeyhint="search"></label>
+      <div class="chips only-narrow" id="c-sys" aria-label="Console"></div>
+      <div class="chips only-narrow" id="c-gen" aria-label="Genre"></div>
+      <div class="padbar only-pad" id="padbar"></div>
+      <p class="sub" id="count" role="status"></p>
+    </header>
+    <div id="grid" class="grid"></div>
+    <p class="sub legend">⚠ : genre à vérifier</p>
+  </main>
+</div>
+<div id="genmenu" class="genmenu" hidden></div>
+<dialog id="fiche" aria-labelledby="f-titre"></dialog>
+<div class="padhelp only-pad">✚ déplacer · A fiche · B retour · L1/R1 console · Select genre · Y rechercher</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
